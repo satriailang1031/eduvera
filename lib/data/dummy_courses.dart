@@ -1,0 +1,75 @@
+import '../models/course_model.dart';
+
+class DummyData {
+  static final List<String> categories = [
+    'All',
+    'Flutter',
+    'UI/UX Design',
+    'Data Science',
+    'Artificial Intelligence',
+    'Business',
+  ];
+
+  static final List<Course> courses = [
+    Course(
+      id: '1',
+      title: 'Flutter Masterclass 2026: Mobile Development',
+      category: 'Flutter',
+      instructor: 'Alex Turner',
+      rating: 4.9,
+      studentsCount: 12450,
+      duration: '18.5 Hours',
+      price: 49.99,
+      imageUrl: 'https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=500&auto=format&fit=crop&q=60',
+      isFavorite: true,
+    ),
+    Course(
+      id: '2',
+      title: 'Advanced UI/UX Design Systems & Figma',
+      category: 'UI/UX Design',
+      instructor: 'Sarah Jenkins',
+      rating: 4.8,
+      studentsCount: 9800,
+      duration: '12.0 Hours',
+      price: 39.99,
+      imageUrl: 'https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?w=500&auto=format&fit=crop&q=60',
+      isFavorite: false,
+    ),
+    Course(
+      id: '3',
+      title: 'Python for Data Science & Machine Learning',
+      category: 'Data Science',
+      instructor: 'Dr. Michael Chen',
+      rating: 4.9,
+      studentsCount: 24100,
+      duration: '28.0 Hours',
+      price: 59.99,
+      imageUrl: 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=500&auto=format&fit=crop&q=60',
+      isFavorite: false,
+    ),
+    Course(
+      id: '4',
+      title: 'Generative AI & LLM App Development',
+      category: 'Artificial Intelligence',
+      instructor: 'Elena Rostova',
+      rating: 4.7,
+      studentsCount: 7300,
+      duration: '10.5 Hours',
+      price: 69.99,
+      imageUrl: 'https://images.unsplash.com/photo-1677442136019-21780efad99a?w=500&auto=format&fit=crop&q=60',
+      isFavorite: true,
+    ),
+    Course(
+      id: '5',
+      title: 'Startup Product Management & Growth',
+      category: 'Business',
+      instructor: 'David Miller',
+      rating: 4.6,
+      studentsCount: 5400,
+      duration: '8.0 Hours',
+      price: 29.99,
+      imageUrl: 'https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&auto=format&fit=crop&q=60',
+      isFavorite: false,
+    ),
+  ];
+}
